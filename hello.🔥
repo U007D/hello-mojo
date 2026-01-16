@@ -1,0 +1,4 @@
+from sys.info import bit_width_of
+
+def main():
+    print("Hello, {}-bit world!".format(bit_width_of[DType.int]()))
